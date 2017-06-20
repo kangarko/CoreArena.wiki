@@ -5,4 +5,4 @@
 * [Getting Help](Getting-Help-the-Right-Way)
 
 **Basics**
-* [Snapshots] (Snapshots)
+* [Snapshots](Snapshots)
