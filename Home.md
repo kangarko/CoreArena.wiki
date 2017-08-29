@@ -1,8 +1,6 @@
 ![Logo](https://i.imgur.com/g62Ak3i.jpg)
 Hello and welcome to the CoreArena wiki! This documentation contains everything you'll need to know to successfully set-up and configure the CoreArena plugin.
 
-Please mind: .. the wikipædia is a work in progress ..
-
 # [Compatibility](Compatibility)
 Before you proceed, know what kind of hardware and software is required to run CoreArena properly.
 
