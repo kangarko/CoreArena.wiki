@@ -1,7 +1,7 @@
 **About**
 * **[Home](https://github.com/kangarko/CoreArena/wiki)**
 
-**Basics**
+**Understanding**
 * [Snapshots](Snapshots)
 
 **Troubleshooting**
