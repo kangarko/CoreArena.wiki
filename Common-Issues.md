@@ -5,6 +5,8 @@ This page covers common issues and gives you tips on maintaining stability over 
 
 * Use `\n` to make a new line. Put the message in quotes. Some systems require different file encodings, see below.
 
+* In localization, you can hide a message by setting it to 'none' or ''.
+
 # Check Your Encoding
 > WordPad or Notepad on Windows is known to cause issues
 
