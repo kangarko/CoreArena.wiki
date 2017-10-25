@@ -4,6 +4,8 @@ This has two benefits:
 * It prevents players from escaping by destroying unwanted parts of your arena - only you set up what you want to destroy.
 * It opens up unlimited possibilities for custom-made destruction.
 
+All of our plugins labeled with **procedural damage** share the same groundwork for it, but details may vary due to different game principles in each plugin. 
+
 An arena snapshot is the state of all blocks within the arena region. It is basically a representation of how exactly your arena looked like, when the snapshot is taken.
 
 # Making Snapshots
