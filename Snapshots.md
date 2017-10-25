@@ -1,3 +1,9 @@
+Our physical engine makes it possible to destroy each arena procedurally and in an unique way each time you play. To achieve this, we use WorldEdit and save your arena map in two states: the first snapshot (when you start playing), and the second, destroyed snapshot (when the arena is completely destroyed). 
+
+This has two benefits:
+* It prevents players from escaping by destroying unwanted parts of your arena - only you set up what you want to destroy.
+* It opens up unlimited possibilities for custom-made destruction.
+
 An arena snapshot is the state of all blocks within the arena region. It is basically a representation of how exactly your arena looked like, when the snapshot is taken.
 
 # Making Snapshots
