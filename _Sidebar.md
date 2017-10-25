@@ -1,8 +1,8 @@
 **About**
 * **[Home](https://github.com/kangarko/CoreArena/wiki)**
 
-**Understanding**
-* [Snapshots](Snapshots)
+**About**
+* [Physical Engine](Physical-Engine)
 
 **Troubleshooting**
 * [Compatibility](Compatibility)
