@@ -8,11 +8,11 @@ This has two benefits:
 
 All of our plugins labeled with **procedural damage** share the same groundwork for it, but details may vary due to different game principles in each plugin. 
 
+An arena snapshot is the state of all blocks within the arena region. It is basically a representation of how exactly your arena looked like, when the snapshot is taken.
+
 ### WorldGuard and FastAsyncWorldEdit Notice
 * FastAsyncWorldEdit may prevent procedural damage from shooting blocks to the air. We recommend testing it out without FAWE if having issues.
 * WorldGuard may also interfere with procedural damage. To fix this, you just have not to set "false" `-build` and `-block-place` flags. If you don't set these flag, or set them "true" it works.
-
-An arena snapshot is the state of all blocks within the arena region. It is basically a representation of how exactly your arena looked like, when the snapshot is taken.
 
 # Making Snapshots
 To create arena snapshot, you need to select a region that represents the arena first. To do that, issue "/ma tools" and get yourself the Region Tool, with which you simply right and left click two region points in the bottom first and top last corner (to make a cuboid region).
