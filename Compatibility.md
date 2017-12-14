@@ -1,5 +1,10 @@
 CoreArena is developed to work fast and provide a high stability grade. I aim to provide compatibility for as many systems as possible, while keeping the plugin clean and easy to maintain.
 
+## Required Plugins
+
+The following plugins must be installed to make CoreArena's function:
+* **[GameAPI](https://www.spigotmc.org/resources/gameapi.48556/)**. A simple library for developers and functions for CoreArena.
+
 ## Additional Plugins
 
 The following plugins may be used to enhance CoreArena's features:
