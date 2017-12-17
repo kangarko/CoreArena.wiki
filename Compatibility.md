@@ -4,11 +4,12 @@ CoreArena is developed to work fast and provide a high stability grade. I aim to
 
 The following plugins must be installed to make CoreArena's function:
 * **[GameAPI](https://www.spigotmc.org/resources/gameapi.48556/)**. A simple library for developers and functions for CoreArena.
+* **WorldEdit**. Allow the creation of arena snapshots and thus the ability to procedurally damage the arena.
 
 ## Additional Plugins
 
 The following plugins may be used to enhance CoreArena's features:
-* **WorldEdit**. Allow the creation of arena snapshots and thus the ability to procedurally damage the arena.
+* **[Boss](https://www.spigotmc.org/resources/%E2%98%9B-boss-unbelievable-custom-monsters.46497/)**. Place Boss monster eggs in monsters spawners to spawn Bosses in the arenas.
 
 ## Variants of Bukkit
 
