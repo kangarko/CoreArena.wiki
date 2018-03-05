@@ -1,5 +1,10 @@
 This page covers common issues and gives you tips on maintaining stability over CoreArena and other Bukkit plugins in general.
 
+# Common Issues
+
+## Help, teleport commands on Player_Leave don't function.
+If you're having trouble teleporting players to a custom location right after the arena ends, especially if using Multiverse-Core, please use [a small plugin made for this](https://github.com/kangarko/CoreArena/files/1747758/ArenaTeleport.zip) by myself. Enter the command to that plugin and test with different delays to see what works.
+
 # Common Tips
 * To use **[color codes](http://minecraft.gamepedia.com/Formatting_codes) using the & character**, put the entire message in quotes (double quotes "" also work). Example: `Random_Message: '&cHello &aworld'`
 
