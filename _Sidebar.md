@@ -1,5 +1,6 @@
 **About**
 * **[Home](https://github.com/kangarko/CoreArena/wiki)**
+* **[Localization](Localization)**
 
 **About**
 * [Physical Engine](Physical-Engine)
