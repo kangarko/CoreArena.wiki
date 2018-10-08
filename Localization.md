@@ -5,9 +5,9 @@ CoreArena speaks your language! We offer a total customization of most in-game m
 ## Editing or Your Localization
 You can create your own unique localization in few simple steps. If you make an unique localization, you are welcome to send it to me and receive credits!
 
-> To avoid data loss, you are encouraged to have your server shut down when manipulating with files.
+### P.S.: The images below are from another plugin but the principles are exactly the same.
 
-**PS**: The images below are from another plugin but the principles are exactly the same.
+> To avoid data loss, you are encouraged to have your server shut down when manipulating with files.
 
 ### 1. Find what your current locale is
 Navigate to your settings.yml file and find the value assigned to the `Locale` key.
