@@ -7,6 +7,7 @@ You can create your own unique localization in few simple steps. If you make an 
 
 ### P.S.: The images below are from another plugin but the principles are exactly the same.
 
+
 > To avoid data loss, you are encouraged to have your server shut down when manipulating with files.
 
 ### 1. Find what your current locale is
