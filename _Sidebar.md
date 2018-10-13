@@ -4,6 +4,7 @@
 
 **About**
 * [Physical Engine](Physical-Engine)
+* [Signs](Signs)
 
 **Troubleshooting**
 * [Compatibility](Compatibility)
