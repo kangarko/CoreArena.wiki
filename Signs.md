@@ -40,6 +40,7 @@ Simply place a new sign and write the "First line" on the first line from below.
 ## Teams sign
 * **Usage**: Opens the teams selection menu.
 * **First line**: [teams]
+* **Supported plugins**: Puncher only
 
 ## Upgrade sign
 * **Usage**: Gives an upgrade to the player.
