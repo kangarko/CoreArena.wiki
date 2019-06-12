@@ -1,3 +1,7 @@
+Find the default main settings and arena settings below:
+
+# Main settings file
+
 For your convenience, here are the default main configuration settings from the settings.yml file:
 
 ````yaml
@@ -445,6 +449,8 @@ Serialization: ""
 # Do not change
 Version: 4
 ````
+
+# Arena settings file
 
 And here is the default arena settings file created individually for each of your arenas:
 
