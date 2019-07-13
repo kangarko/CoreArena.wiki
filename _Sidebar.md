@@ -6,6 +6,7 @@
 **About**
 * [Physical Engine](Physical-Engine)
 * [Signs](Signs)
+* [Chest Refill](Chest-Refill)
 
 **Troubleshooting**
 * [Compatibility](Compatibility)
