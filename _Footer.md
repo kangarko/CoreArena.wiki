@@ -1,1 +1,1 @@
-CoreArena 2017 © kangarko
+2017 - 2019 © MineAcademy | [Code Own Plugins, Build Unique Servers](https://mineacademy.org/gf-join)
