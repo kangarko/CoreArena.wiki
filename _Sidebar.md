@@ -7,6 +7,7 @@
 * [Physical Engine](Physical-Engine)
 * [Signs](Signs)
 * [Chest Refill](Chest-Refill)
+* [PlaceholderAPI Variables](PlaceholderAPI)
 
 **Troubleshooting**
 * [Compatibility](Compatibility)
