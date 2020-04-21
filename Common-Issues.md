@@ -5,6 +5,8 @@ This page covers common issues and gives you tips on maintaining stability over 
 ## Teleport commands on Player_Leave don't function.
 If you're having trouble teleporting players to a custom location right after the arena ends, especially if using Multiverse-Core, please use [a small plugin made for this](https://github.com/kangarko/CoreArena/files/3245901/ArenaTeleport.zip) by myself. Enter the command to that plugin and test with different delays to see what works. For more information, [see this](https://github.com/kangarko/CoreArena/issues/54).
 
+## Users don't see classes.
+Please add the permission corearena.class.KIT_NAME.
 ## I have FastAsyncWorldEdit and the procedural damage does not work!
 Check console for "[FAWE `tick-limiter`] Detected and cancelled physics lag source (...)" messages. Try to disable tick-limiter to see if it helps. Make sure you have both latest FastAsyncWorldEdit and CoreArena. 
 
