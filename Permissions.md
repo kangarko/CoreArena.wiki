@@ -19,10 +19,10 @@ Info: Gives the player the ability to open the Rewards menu using "/ca rewards".
 
 Perm: corearena.command.class
 Info: Gives the player the ability to open the Classes menu using "/ca class".
-```
+````
 ### Admin Commands
 
-```yml
+````yml
 Perm: corearena.command.edit
 Info: Toggle an arena's edit mode using "/ca edit".
 
@@ -58,11 +58,11 @@ Info: Reply to server's conversation "/ca conversation".
 
 Perm: corearena.command.tp
 Info: Teleport to an arena using "/ca tp".
-```
+````
 
 ### Miscellaneous commands
 
-```yml
+````yml
 Perm: corearena.chat.global
 Info: Begin a message with '!' to send it to everyone on the server instead of only players in your arena.
 
