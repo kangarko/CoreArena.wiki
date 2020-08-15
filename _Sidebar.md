@@ -1,6 +1,7 @@
 **Main**
 * **[Home](https://github.com/kangarko/CoreArena/wiki)**
 * **[Localization](Localization)**
+* **[Permissions](Permissions)**
 * [Default settings](Default-settings)
 
 **About**
