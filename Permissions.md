@@ -1,86 +1,77 @@
-Here is our latest permission class listing all permissions. To use them, simple replace {plugin_name} with corearena:
+Here you can view all the permission this plugin supports. We recommend using LuckPerms as a permission plugin, as it has proven stability over the many years of its course.
 
-Example: Change `{plugin_name}.command.join` to `corearena.command.join`
+## CoreArena Commands
+Permissions for the main plugin's command.
 
-````java
-public class Permissions {
+### Basic Commands
+````yml
+Perm: corearena.command.join
+Info: Gives the player the ability to join an arena using "/ca join".
 
-	public static final class Commands {
+Perm: corearena.command.leave
+Info: Gives the player the ability to leave an arena using "/ca leave".
 
-		// Join arenas
-		public static final String JOIN = "{plugin_name}.command.join";
+Perm: corearena.command.list
+Info: Gives the player the ability to see the available arenas using "/ca list".
 
-		// Leave arena
-		public static final String LEAVE = "{plugin_name}.command.leave";
+Perm: corearena.command.rewards
+Info: Gives the player the ability to open the Rewards menu using "/ca rewards".
 
-		// List available arenas
-		public static final String LIST = "{plugin_name}.command.list";
+Perm: corearena.command.class
+Info: Gives the player the ability to open the Classes menu using "/ca class".
+```
+### Admin Commands
 
-		// Rewards' menu.
-		public static final String REWARDS = "{plugin_name}.command.rewards";
+```yml
+Perm: corearena.command.edit
+Info: Toggle an arena's edit mode using "/ca edit".
 
-		// Class' menu.
-		public static final String CLASS = "{plugin_name}.command.class";
+Perm: corearena.command.items
+Info: Open the Items menu to keep editing the arena using "/ca items".
 
-		/**     ADMIN COMMANDS BELOW    */
+Perm: corearena.command.tools
+Info: Open the Tools menu to keep editing the arena using "/ca tools".
 
-		// Toggle an arena's edit mode
-		public static final String EDIT = "{plugin_name}.command.edit";
+Perm: corearena.command.menu
+Info: Open the Admins menu using "/ca menu".
 
-		// Items' menu
-		public static final String ITEMS = "{plugin_name}.command.items";
+Perm: corearena.command.nugget
+Info: Manage player nuggets "/ca nugget".
 
-		// Tools' menu
-		public static final String TOOLS = "{plugin_name}.command.tools";
+Perm: corearena.command.reload
+Info: Reload the plugin using "/ca reload". (Disclaimer: It might break things. It's always best to restart the server, so use at your own risk.)
 
-		// Open admin menu
-		public static final String MENU = "{plugin_name}.command.menu";
+Perm: corearena.command.start
+Info: Forces an arena to start using "/ca start".
 
-		// Manage player nuggets
-		public static final String NUGGET = "{plugin_name}.command.nugget";
+Perm: corearena.command.stop
+Info: Forces arenas to finish using "/ca stop".
 
-		// Break the plugin
-		public static final String RELOAD = "{plugin_name}.command.reload";
+Perm: corearena.command.new
+Info: Create new arenas using "/ca new <name of the new arena>".
 
-		// Start pending arenas
-		public static final String START = "{plugin_name}.command.start";
+Perm: corearena.command.find
+Info: Find arenas at player's location using "/ca find <player>".
 
-		// Stop running arenas
-		public static final String STOP = "{plugin_name}.command.stop";
+Perm: corearena.command.conversation
+Info: Reply to server's conversation "/ca conversation".
 
-		// Create new arenas
-		public static final String NEW = "{plugin_name}.command.new";
+Perm: corearena.command.tp
+Info: Teleport to an arena using "/ca tp".
+```
 
-		// Find arenas at player's location
-		public static final String FIND = "{plugin_name}.command.find";
+### Miscellaneous commands
 
-		// Reply to server's conversation
-		public static final String CONVERSATION = "{plugin_name}.command.conversation";
+```yml
+Perm: corearena.chat.global
+Info: Begin a message with '!' to send it to everyone on the server instead of only players in your arena.
 
-		// Teleport to an arena.
-		public static final String TP = "{plugin_name}.command.tp";
-	}
+Perm: corearena.chat.color.red
+Info: Permission to have a red name in the arena chat. (Not customizable)
 
-	public static final class Chat {
+Perm: corearena.bypass.arenacommands
+Info: Allow running commands while playing in an arena.
 
-		// Being a message with '!' to send it to everyone on the server instead of only players in your arena.
-		public static final String GLOBAL = "{plugin_name}.chat.global";
-
-		// Permission to have a red name in the arena chat.
-		@Deprecated // Not customizable
-		public static final String RED_COLOR = "{plugin_name}.chat.color.red";
-	}
-
-	public static final class Bypass {
-
-		// Allow running commands while playing in an arena
-		public static final String ARENA_COMMANDS = "{plugin_name}.bypass.arenacommands";
-	}
-
-	public static final class Tools {
-
-		// Grants permission to right click with tools as specified in the tools menu and use them.
-		public static final String TOOLS = "{plugin_name}.tools";
-	}
-}
+Perm: corearena.tools
+Info: Grants permission to right click with tools as specified in the tools menu and use them.
 ````
