@@ -10,6 +10,11 @@ Please add the permission corearena.class.KIT_NAME.
 ## I have FastAsyncWorldEdit and the procedural damage does not work!
 Check console for "[FAWE `tick-limiter`] Detected and cancelled physics lag source (...)" messages. Try to disable tick-limiter to see if it helps. Make sure you have both latest FastAsyncWorldEdit and CoreArena. 
 
+## How to run commands / give items on certain/every nth phase?
+See this section in your arena.yml file:
+
+![a](https://i.imgur.com/atVztMh.png)
+
 # Common Tips
 * To use **[color codes](http://minecraft.gamepedia.com/Formatting_codes) using the & character**, put the entire message in quotes (double quotes "" also work). Example: `Random_Message: '&cHello &aworld'`
 
