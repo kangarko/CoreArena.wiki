@@ -1,16 +1,18 @@
 **Main**
 * **[Home](https://github.com/kangarko/CoreArena/wiki)**
-* **[Localization](Localization)**
-* **[Permissions](Permissions)**
-* [Default settings](Default-settings)
+* **[Common Issues](Common-Issues)**
 
 **About**
 * [Physical Engine](Physical-Engine)
 * [Signs](Signs)
 * [Chest Refill](Chest-Refill)
+
+**Setting Up**
+* [Localization](Localization)
+* [Permissions](Permissions)
+* [Settings](Default-settings)
 * [PlaceholderAPI Variables](PlaceholderAPI)
 
 **Troubleshooting**
 * [Compatibility](Compatibility)
-* **[Common Issues](Common-Issues)**
 * [Getting Help](Getting-Help-the-Right-Way)
