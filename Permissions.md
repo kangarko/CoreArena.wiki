@@ -5,8 +5,10 @@ Permissions for the main plugin's command.
 
 ### Basic Commands
 ````yml
-Perm: corearena.command.join
+Perm: corearena.command.join.{arena}
 Info: Gives the player the ability to join an arena using "/ca join".
+You need both corearena.command.join and the other version with {arena}
+replaced with arenas you want the player to be able to join into.
 
 Perm: corearena.command.leave
 Info: Gives the player the ability to leave an arena using "/ca leave".
