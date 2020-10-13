@@ -40,3 +40,5 @@ Supply ARENA variable as per above instructions in "two argument variables" sect
 - {corearena_ARENA_player_X_location} = Location of the player.
 - {corearena_ARENA_player_X_exp} = Experience of the player required for the next level.
 - {corearena_ARENA_player_X_level} = Level of the player.
+
+`Example:` {corearena_player_player_1_health}
