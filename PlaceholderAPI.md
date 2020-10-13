@@ -1,9 +1,42 @@
-Currently, we offer a limited amount of variables you can use together with PlaceholderAPI, your favorite plugin that supports it and the CoreArena installed.
+If you install PlaceholderAPI, you can take advantage of our rich placeholder system and use our placeholders ANYWHERE on the server. Even in other plugins like ChatControl Pro or your favourite scoreboard plugin 
 
-> Important: Your plugin may require %corearena_X% syntax instead of our {corearena_X} syntax.
+> Important: Your plugin may require %corearena_X% syntax instead of our {corearena_X} syntax outlined below.
 
-## Variables list
+### One argument variables:
 
-- {corearena_nuggets} = The amount of Nuggets a player has
-- {corearena_is_playing} = True/False flag if the player is currently playing
-- {corearena_class} = A player's class or nothing if he has not yet selected a class in the arena he plays in
+- {corearena_nuggets} = The amount of Nuggets a player has.
+- {corearena_is_playing} = Returns "yes" or "no" depending if the player is currently playing.
+- {corearena_class} = A player's class or "none" if he has not yet selected a class in the arena he plays in.
+
+### Two arguments variables:
+
+For the variables below, please supply ARENA with the actual arena name. If unsure, type "player" instead of ARENA and we will replace it with the arena of the current playing player for whom the variables are being replaced.
+
+- {corearena_ARENA_mobcount} = Amount of monsters in an arena.
+- {corearena_ARENA_maxphase} = Maximum phase or "infinite" of an arena.
+- {corearena_ARENA_phase} = Current arena phase.
+- {corearena_ARENA_remaining} = Remaining time in "1m1s" format (automatically built-up, if less than 1m is left we only show 59s instead of 0m59s etc.)
+
+`Example:` {corearena_player_phase}
+
+### Three arguments variables:
+Supply PLAYER with the player name. If unsure, supply it with "current" and we will replace it with the active player for whom the variable is being replaced.
+
+Supply ARENA variable as per above instructions in "two argument variables" section.
+
+- {corearena_ARENA_PLAYER_health} = Health of the player.
+- {corearena_ARENA_PLAYER_location} = Location of the player.
+- {corearena_ARENA_PLAYER_exp} = Experience of the player required for the next level.
+- {corearena_ARENA_PLAYER_level} = Level of the player.
+
+`Example:` {corearena_player_current_health}
+
+### Found arguments variables:
+Supply X with the player index in your arena. If there are two players playing, you can use "1" or "2" to get those players. If you specify an invalid number, we return "dead".
+
+Supply ARENA variable as per above instructions in "two argument variables" section.
+
+- {corearena_ARENA_player_X_health} = Health of the player.
+- {corearena_ARENA_player_X_location} = Location of the player.
+- {corearena_ARENA_player_X_exp} = Experience of the player required for the next level.
+- {corearena_ARENA_player_X_level} = Level of the player.
