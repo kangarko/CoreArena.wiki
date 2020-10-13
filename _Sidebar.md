@@ -1,6 +1,7 @@
 **Main**
 * **[Home](https://github.com/kangarko/CoreArena/wiki)**
 * **[Common Issues](Common-Issues)**
+* **[Variables](PlaceholderAPI)**
 
 **About**
 * [Physical Engine](Physical-Engine)
@@ -11,7 +12,6 @@
 * [Localization](Localization)
 * [Permissions](Permissions)
 * [Settings](Default-settings)
-* [PlaceholderAPI Variables](PlaceholderAPI)
 
 **Troubleshooting**
 * [Compatibility](Compatibility)
