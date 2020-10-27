@@ -26,6 +26,7 @@ Supply PLAYER with the player name. If unsure, supply it with "current" and we w
 
 Supply ARENA variable as per above instructions in "two argument variables" section.
 
+- {corearena_ARENA_PLAYER_name} = Player name.
 - {corearena_ARENA_PLAYER_health} = Health of the player.
 - {corearena_ARENA_PLAYER_location} = Location of the player.
 - {corearena_ARENA_PLAYER_exp} = Experience of the player required for the next level.
@@ -39,6 +40,7 @@ Supply X with the player index in your arena. If there are two players playing, 
 
 Supply ARENA variable as per above instructions in "two argument variables" section.
 
+- {corearena_ARENA_player_X_name} = Player name.
 - {corearena_ARENA_player_X_health} = Health of the player.
 - {corearena_ARENA_player_X_location} = Location of the player.
 - {corearena_ARENA_player_X_exp} = Experience of the player required for the next level.
