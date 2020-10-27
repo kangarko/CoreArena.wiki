@@ -16,6 +16,8 @@ For the variables below, please supply ARENA with the actual arena name. If unsu
 - {corearena_ARENA_maxphase} = Maximum phase or "infinite" of an arena.
 - {corearena_ARENA_phase} = Current arena phase.
 - {corearena_ARENA_remaining} = Remaining time in "1m1s" format (automatically built-up, if less than 1m is left we only show 59s instead of 0m59s etc.)
+- {corearena_ARENA_alive} = The amount of players in the arena.
+- {corearena_ARENA_lives} = The amount of lives each player has in the arena (if configured).
 
 `Example:` {corearena_player_phase}
 
@@ -28,6 +30,7 @@ Supply ARENA variable as per above instructions in "two argument variables" sect
 - {corearena_ARENA_PLAYER_location} = Location of the player.
 - {corearena_ARENA_PLAYER_exp} = Experience of the player required for the next level.
 - {corearena_ARENA_PLAYER_level} = Level of the player.
+- {corearena_ARENA_PLAYER_livesleft} = Lives left of the player.
 
 `Example:` {corearena_player_current_health}
 
