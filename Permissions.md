@@ -77,6 +77,6 @@ Info: Allow running commands while playing in an arena.
 Perm: corearena.tools
 Info: Grants permission to right click with tools as specified in the tools menu and use them.
 
-Perm: corearena.class.{class-name}
+Perm: corearena.class.{class_name}
 Info: Permission to allow or deny a specific CoreArena class to a group or user.
 ````
