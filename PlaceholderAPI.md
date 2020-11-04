@@ -32,7 +32,8 @@ Supply ARENA variable as per above instructions in "two argument variables" sect
 - {corearena_ARENA_PLAYER_exp} = Experience of the player required for the next level.
 - {corearena_ARENA_PLAYER_level} = Level of the player.
 - {corearena_ARENA_PLAYER_livesleft} = Lives left of the player.
-- {corearena_ARENA_PLAYER_nearestmob} = The nearest aggressive mob location.
+- {corearena_ARENA_PLAYER_nearestmob} = The nearest aggressive mob location x y z.
+- {corearena_ARENA_PLAYER_nearestmobmeters} = The nearest aggressive mob location in meters.
 
 `Example:` {corearena_player_current_health}
 
@@ -47,6 +48,7 @@ Supply ARENA variable as per above instructions in "two argument variables" sect
 - {corearena_ARENA_player_X_exp} = Experience of the player required for the next level.
 - {corearena_ARENA_player_X_level} = Level of the player.
 - {corearena_ARENA_player_X_livesleft} = Lives left of the player.
-- {corearena_ARENA_player_X_nearestmob} = The nearest aggressive mob location.
+- {corearena_ARENA_player_X_nearestmob} = The nearest aggressive mob location in x y z.
+- {corearena_ARENA_player_X_nearestmobmeters} = The nearest aggressive mob location in meters.
 
 `Example:` {corearena_player_player_1_health}
