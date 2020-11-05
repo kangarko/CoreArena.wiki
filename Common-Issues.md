@@ -7,8 +7,12 @@ If you're having trouble teleporting players to a custom location right after th
 
 ## Users don't see classes.
 Please add the permission corearena.class.KIT_NAME.
+## Arenas phases get stuck randomly?
+If you are using `monsters `as your `next_phase_mode` in arenas.yml, please kill all entities or mobs when saving arena snapshots, and if you like, you can use the `%corearena_player_current_nearestmob%` in a scoreboard to track down mobs inside your arena if you can't find them...
 ## I have FastAsyncWorldEdit and the procedural damage does not work!
-Check console for "[FAWE `tick-limiter`] Detected and cancelled physics lag source (...)" messages. Try to disable tick-limiter to see if it helps. Make sure you have both latest FastAsyncWorldEdit and CoreArena. 
+Check console for "[FAWE `tick-limiter`] Detected and cancelled physics lag source (...)" messages. Try to disable tick-limiter to see if it helps. Make sure you have both latest FastAsyncWorldEdit and CoreArena.
+
+As of 1.16.x and possibly earlier, FAWE does not work with CoreArena, this is not because of CoreArena, but rather the fact that FAWE is very unstable at this point in time. But don't worry, you can simply use the normal WorldEdit plugin and enable `Block_Bulk_Restore_Amount` in settings.yml to stop lag when loading large arenas!
 
 ## How to run commands / give items on certain/every nth phase?
 See this section in your arena.yml file:
