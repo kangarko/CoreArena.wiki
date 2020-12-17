@@ -1,5 +1,10 @@
 This page covers common issues and gives you tips on maintaining stability over CoreArena and other Bukkit plugins in general.
 
+# Questions
+
+## Can I have a class limit for players?
+Yes, there's currently a workaround available, see this: https://github.com/kangarko/CoreArena/issues/401#issuecomment-746900595
+
 # Common Issues
 
 ## Teleport commands on Player_Leave don't function.
