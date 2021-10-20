@@ -29,4 +29,4 @@ You can run CoreArena on the following Minecraft versions. Please note that the 
 * **Minecraft 1.10.x** - Native compatibility.
 * **Minecraft 1.9.x** - Native compatibility.
 * **Minecraft 1.8.x** - Native compatibility.
-* **Minecraft 1.7.10** - Compatible, but some features may be missing to to lack of so many libraries and methods added during the past three years.
+* **Minecraft 1.7.10** - Compatible, but some features may be missing to to lack of so many libraries and methods.
