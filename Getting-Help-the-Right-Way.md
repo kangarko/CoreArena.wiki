@@ -9,7 +9,7 @@ When having that annoying error popping in your console, something went unexpect
 
 Many times it will tell what you need to do. Here for example, the file is no longer a valid YAML, usually caused by a syntax or a spelling error. In this very case, I recommend checking the file content on [this website](http://yaml-online-parser.appspot.com/). Other times it might be something else; take a bit of time to read and try to understand the error stack before posting issue. Also make sure your Java version and server version meet minimum requirements.
 
-![Trace](http://i.imgur.com/nBiwPWb.png)
+![Lol I broke the thing](https://i.imgur.com/au5ghaU.png)
 
 # Before You Report
 1. Give it **ten minutes** and experiment. Either you do it, or I do it. We have limited time on this planet, and I would rather spend it on actual development.
