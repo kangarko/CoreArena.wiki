@@ -41,5 +41,5 @@ Many times it will tell what you need to do. Here for example, the file is no lo
 5. Include sections from your settings files that you have changed and believe might cause the issue.
 
 ```
-Upload (the effective part of the) affected file(s) on pastebin.net
+Upload (the effective part of the) affected file(s) on pastebin.com
 ```
