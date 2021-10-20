@@ -1,15 +1,8 @@
 CoreArena is developed to work fast and provide a high stability grade. I aim to provide compatibility for as many systems as possible, while keeping the plugin clean and easy to maintain.
 
-## Required Plugins
-
-The following plugins must be installed to make CoreArena's function:
-* **[GameAPI](https://www.spigotmc.org/resources/gameapi.48556/)**. A simple library for developers and functions for CoreArena.
+## Recommended Plugins
 * **WorldEdit**. Allow the creation of arena snapshots and thus the ability to procedurally damage the arena.
-
-## Additional Plugins
-
-The following plugins may be used to enhance CoreArena's features:
-* **[Boss](https://www.spigotmc.org/resources/%E2%98%9B-boss-unbelievable-custom-monsters.46497/)**. Place Boss monster eggs in monsters spawners to spawn Bosses in the arenas.
+* **[Boss](https://www.mc-market.org/resources/21619/)**. Place Boss monster eggs in monsters spawners to spawn custom monsters in the arenas.
 
 ## Variants of Bukkit
 
@@ -26,6 +19,7 @@ CoreArena requires **Java 8** or newer version to run correctly.
 ## Minecraft Version
 You can run CoreArena on the following Minecraft versions. Please note that the `x` stands for any sub-version, for example 1.11.0 or 1.11.2.
 
+* **Minecraft 1.17.x** - Native compatibility.
 * **Minecraft 1.16.x** - Native compatibility.
 * **Minecraft 1.15.x** - Native compatibility.
 * **Minecraft 1.14.x** - Native compatibility.
