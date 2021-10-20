@@ -17,7 +17,7 @@ There are many variants of Bukkit which all do slightly different things that so
 CoreArena requires **Java 8** or newer version to run correctly. 
 
 ## Minecraft Version
-You can run CoreArena on the following Minecraft versions. Please note that the `x` stands for any sub-version, for example 1.11.0 or 1.11.2.
+You can run CoreArena on the following Minecraft versions. Please note that the `x` stands for any sub-version, for example 1.17.0 or 1.17.1.
 
 * **Minecraft 1.17.x** - Native compatibility.
 * **Minecraft 1.16.x** - Native compatibility.
