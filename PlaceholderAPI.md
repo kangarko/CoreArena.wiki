@@ -14,7 +14,8 @@ For the variables below, please supply ARENA with the actual arena name. If unsu
 
 - {corearena_ARENA_mobcount} = Amount of monsters in an arena.
 - {corearena_ARENA_maxphase} = Maximum phase or "infinite" of an arena.
-- {corearena_ARENA_phase} = Current arena phase.
+- {corearena_ARENA_phase} = Current arena phase (wave number).
+- {corearena_ARENA_state} = Current arena state (string, translate in your localization file).
 - {corearena_ARENA_remaining} = Remaining time in "1m1s" format (automatically built-up, if less than 1m is left we only show 59s instead of 0m59s etc.)
 - {corearena_ARENA_alive} = The amount of players in the arena.
 - {corearena_ARENA_lives} = The amount of lives each player has in the arena (if configured).
