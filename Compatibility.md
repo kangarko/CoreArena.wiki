@@ -19,17 +19,17 @@ CoreArena requires **Java 8** or newer version to run correctly.
 ## Minecraft Version
 You can run CoreArena on the following Minecraft versions. Please note that the `x` stands for any sub-version, for example 1.17.0 or 1.17.1.
 
-* **Minecraft 1.20.x** - Native compatibility.
-* **Minecraft 1.19.x** - Native compatibility.
-* **Minecraft 1.18.x** - Native compatibility.
-* **Minecraft 1.17.x** - Native compatibility.
-* **Minecraft 1.16.x** - Native compatibility.
-* **Minecraft 1.15.x** - Native compatibility.
-* **Minecraft 1.14.x** - Native compatibility.
-* **Minecraft 1.13.x** - Native compatibility.
-* **Minecraft 1.12.x** - Native compatibility.
-* **Minecraft 1.11.x** - Native compatibility.
-* **Minecraft 1.10.x** - Native compatibility.
-* **Minecraft 1.9.x** - Native compatibility.
-* **Minecraft 1.8.x** - Native compatibility.
+* **Minecraft 1.20.x** - Compatible.
+* **Minecraft 1.19.x** - Compatible.
+* **Minecraft 1.18.x** - Compatible.
+* **Minecraft 1.17.x** - Compatible.
+* **Minecraft 1.16.x** - Compatible.
+* **Minecraft 1.15.x** - Compatible.
+* **Minecraft 1.14.x** - Compatible.
+* **Minecraft 1.13.x** - Compatible.
+* **Minecraft 1.12.x** - Compatible.
+* **Minecraft 1.11.x** - Compatible.
+* **Minecraft 1.10.x** - Compatible.
+* **Minecraft 1.9.x** - Compatible.
+* **Minecraft 1.8.x** - Compatible.
 * **Minecraft 1.7.10** - Compatible, but some features may be missing to to lack of many libraries and methods.
