@@ -7,6 +7,10 @@ Yes, there's currently a workaround available, see this: https://github.com/kang
 
 # Common Issues
 
+## Procedural damage doesn't work
+**1.13+**: This feature requires Minecraft 1.13 or greater.
+**WorldGuard**: Ensure that block-break flag is **true**. If you set it to false in the __global__ region, you need to make a custom WorldGuard region around the arena and set it to true there.
+
 ## Teleport commands on Player_Leave don't function.
 If you're having trouble teleporting players to a custom location right after the arena ends, especially if using Multiverse-Core, please use [a small plugin made for this](https://github.com/kangarko/CoreArena/files/3245901/ArenaTeleport.zip) by myself. Enter the command to that plugin and test with different delays to see what works. For more information, [see this](https://github.com/kangarko/CoreArena/issues/54).
 
