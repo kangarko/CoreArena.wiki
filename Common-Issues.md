@@ -2,6 +2,9 @@ This page covers common issues and gives you tips on maintaining stability over 
 
 # Questions
 
+## Using CoreArena for dungeons
+You can see some good tips on using our maps in your dungeons including chest refills and waves of mob fights here: https://github.com/kangarko/CoreArena/issues/507
+
 ## Can I have a class limit for players?
 Yes, there's currently a workaround available, see this: https://github.com/kangarko/CoreArena/issues/401#issuecomment-746900595
 
