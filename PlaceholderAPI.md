@@ -6,6 +6,7 @@ If you install PlaceholderAPI, you can take advantage of our rich placeholder sy
 
 - {corearena_nuggets} = The amount of Nuggets a player has.
 - {corearena_is_playing} = Returns "yes" or "no" depending if the player is currently playing.
+- {corearena_is_in_lobby} = Returns "yes" or "no" depending if the player is in an arena lobby waiting for the game to start.
 - {corearena_class} = A player's class or "none" if he has not yet selected a class in the arena he plays in.
 
 ### Two arguments variables:
