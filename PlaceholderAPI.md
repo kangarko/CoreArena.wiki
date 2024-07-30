@@ -13,7 +13,7 @@ If you install PlaceholderAPI, you can take advantage of our rich placeholder sy
 
 For the variables below, please supply ARENA with the actual arena name. 
 
-#### Note: Replace ARENA with "player" to replace variables of the arena of the current playing player for whom the variables are being replaced.
+#### Note: Replace ARENA with "player" to replace variables for the playing player (player must be playing an arena), or with "location" for the arena at the player's location (regardless if player is playing it).
 
 - {corearena_ARENA_mobcount} = Amount of monsters in an arena.
 - {corearena_ARENA_maxphase} = Maximum phase or "infinite" of an arena.
@@ -28,6 +28,7 @@ For the variables below, please supply ARENA with the actual arena name.
 `Example:` {corearena_player_phase}
 
 ### Three arguments variables:
+
 Supply PLAYER with the player name. If unsure, supply it with "current" and we will replace it with the active player for whom the variable is being replaced.
 
 Supply ARENA variable as per above instructions in "two argument variables" section.
